@@ -1,0 +1,3 @@
+{% load wagtailimages_tags %}<div class="products">{% for product in self.products %}
+  <a href="{{ product.url }}">{% image product.image width-902 %}<span>{{ product.name }}{% if product.price %}<br>{{ product.price }}{% endif %}</span></a>{% endfor %}
+</div>

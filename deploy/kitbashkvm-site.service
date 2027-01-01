@@ -1,0 +1,22 @@
+# Installed to /etc/systemd/system/ by deploy/server-setup.sh
+[Unit]
+Description=kitbashkvm.com (Django and Wagtail)
+After=network.target
+
+[Service]
+User=appsuser
+Group=appsuser
+WorkingDirectory=/var/www/kitbashkvm.com
+ExecStart=/var/www/kitbashkvm.com/.venv/bin/gunicorn -c deploy/gunicorn.conf.py
+ExecReload=/bin/kill -HUP $MAINPID
+Restart=always
+RestartSec=3
+StandardOutput=append:/var/www/kitbashkvm.com/logs/site.log
+StandardError=inherit
+
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=full
+
+[Install]
+WantedBy=multi-user.target

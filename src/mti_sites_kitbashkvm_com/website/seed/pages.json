@@ -1,0 +1,60 @@
+{
+  "images": {
+    "kitbash-kvm-logo-wide.png": "KitBash KVM",
+    "diagram-to-use-homepage.png": "Diagram: a host laptop connects to KitBash KVM by USB-C; the KVM connects to the target by USB-C for mouse and keyboard, and by HDMI for video",
+    "tindie-kvm.png": "KitBash KVM",
+    "tindie-kvm-diy.png": "KitBash KVM DIY kit",
+    "kitbash-black-1.png": "An assembled KitBash KVM",
+    "web-controller-capture.png": "The web controller in Chrome, showing a Raspberry Pi desktop"
+  },
+  "home": {
+    "title": "Home", "slug": "home", "seo_title": "KitBash KVM",
+    "store_url": "https://www.tindie.com/stores/iolovers/",
+    "search_description": "KitBash KVM is a DIY hardware and software solution for controlling one machine with another.",
+    "body": [
+      ["image", {"image": {"$image": "kitbash-kvm-logo-wide.png"}, "caption": ""}],
+      ["text", "<p>KitBash KVM is a DIY hardware and software solution for controlling one machine with another.</p><p>If you have ever wanted to have a simple device to take control of another machine you are working on, be that a server, raspberry pi, or android device, KitBash KVM lets you do that, and is 100% open source.</p>"],
+      ["image", {"image": {"$image": "diagram-to-use-homepage.png"}, "caption": ""}],
+      ["text", "<p>You can purchase a preconstructed device, buy a kit, or print and build your own from scratch.</p><p>Then use a free and open source web client to control the target machine.</p><h2>What do I need?</h2>"],
+      ["products", {"products": [
+        {"name": "KitBash KVM", "price": "$49.98", "url": "https://www.tindie.com/products/iolovers/kitbash-kvm/", "image": {"$image": "tindie-kvm.png"}},
+        {"name": "KitBash KVM DIY KIT", "price": "$29.98", "url": "https://www.tindie.com/products/iolovers/kitbash-kvm-diy-kit/", "image": {"$image": "tindie-kvm-diy.png"}}
+      ]}],
+      ["text", "<h2>I’ve got one, now what?</h2><p>Visit the <b><a href=\"/getting-started/\">Getting Started Guide</a></b>, or if you are feeling adventurous and using Chrome, simply visit <b><a href=\"https://controller.kitbashkvm.com\">controller.kitbashkvm.com</a></b> for a ready to use web client using Google Chrome.</p>"]
+    ]
+  },
+  "pages": [
+    {
+      "title": "Getting Started", "slug": "getting-started", "menu_title": "Get Started", "show_in_menus": true,
+      "search_description": "Connect KitBash KVM and start controlling another machine.",
+      "body": [
+        ["text", "<ol><li><b>Connect KitBash KVM to the controlling Host PC</b>.</li><li><b>Connect the HDMI and USBC Mouse / Keyboard Cable to the target machine</b>.</li><li><b>Go to <a href=\"https://controller.kitbashkvm.com\">controller.kitbashkvm.com</a></b> once it is connected.</li></ol><h2>It’s that easy!</h2>"]
+      ]
+    },
+    {
+      "title": "Web Controller", "slug": "controller", "show_in_menus": true,
+      "search_description": "Control another machine from Google Chrome with the KitBash KVM Web Controller.",
+      "body": [
+        ["text", "<p>Google Chrome is required to use the KitBash KVM Web Controller. To use the Web Controller simply visit: <b><a href=\"https://controller.kitbashkvm.com\">controller.kitbashkvm.com</a>.</b> You will be prompt to allow your microphone and camera to be shared, this is normal.</p><p>Press ESC at any time to stop controlling.</p>"],
+        ["buttons", {"buttons": [{"text": "Start Web Controller", "url": "https://controller.kitbashkvm.com"}]}],
+        ["image", {"image": {"$image": "web-controller-capture.png"}, "caption": ""}]
+      ]
+    },
+    {
+      "title": "Assembly Guide", "slug": "assembly-guide", "menu_title": "DIY", "show_in_menus": true,
+      "search_description": "Assembling a KitBash KVM, and building your own from other parts.",
+      "body": [
+        ["text", "<ul><li>KitBash KVM Assembly</li><li>3D cases / models</li><li>DIY Details / Information</li></ul><h2>KitBash KVM Assembly</h2><h2>DIY Build Information</h2><p>The <b>Web Controller</b> is compatible with any <b>USB Capture Card</b> and <b>CH9329 Serial Based HID adapter.</b><br/><b>KitBash KVM</b> puts these into one easy to use device, however any USB Capture Card and Serial to CH9329 can be used. Please See Links Below for purchasing these directly.</p>"]
+      ]
+    },
+    {
+      "title": "About", "slug": "about", "show_in_menus": true,
+      "search_description": "Why KitBash KVM exists: an affordable way to use your own laptop as another machine's screen, mouse and keyboard.",
+      "body": [
+        ["text", "<h2>It’s a Passion Project!</h2><p>Kitbash KVM is a passion project. When I started out, the only solutions out there where WAY over priced. As time went on, and I made slow progress, some cheaper options eventually came out, I even tested a few of them out, but most were still pretty expensive, or complex. How hard was it to just have a cable I plugged into my laptop to let it control another machine?</p><p>It just seemed crazy to me that there wasn’t some reasonably priced solution so that a garage server admin like me, or a highschooler with a new Raspberry PI didn’t have to pay crazy amounts for a small piece of kit, just to use their own laptop as a screen, mouse, and Keyboard for another machine.</p>"],
+        ["image", {"image": {"$image": "kitbash-black-1.png"}, "caption": ""}],
+        ["text", "<p>And it turns out I wasn’t the only one, over the last few years I’ve seen more and more passion projects like mine pop up doing similar things, some even on kickstarter (though those are still a bit pricey).</p><p>I don’t know if I’ll get there, but my goal is for folks to have say a $30 piece of kit that they can get when they are getting into computers, especially the Raspberry PI ecosystem, so that they don’t need to waste their time, money, and energy on a more expensive solution, or lugging around spares for everything.</p><p>If you like the project, feel free to contribute on <b><a href=\"https://github.com/sethstenzel/kitbash-kvm\">github</a></b> or drop me a line.</p><p>~Seth S.</p>"]
+      ]
+    }
+  ]
+}

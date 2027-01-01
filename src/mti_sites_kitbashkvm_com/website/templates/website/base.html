@@ -1,0 +1,33 @@
+{% load static wagtailuserbar website_tags %}<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% block title %}{% firstof page.seo_title page.title %}{% if page.url != "/" %} – KitBash KVM{% endif %}{% endblock %}</title>
+  {% if page %}{% if page.search_description %}<meta name="description" content="{{ page.search_description }}">
+  <meta property="og:description" content="{{ page.search_description }}">{% endif %}
+  <link rel="canonical" href="{{ page.full_url }}">
+  <meta property="og:title" content="{% firstof page.seo_title page.title %}">
+  <meta property="og:url" content="{{ page.full_url }}">
+  <meta property="og:type" content="website">{% endif %}
+  <link rel="icon" href="{% static 'website/img/favicon-32.png' %}" sizes="32x32">
+  <link rel="icon" href="{% static 'website/img/favicon-192.png' %}" sizes="192x192">
+  <link rel="stylesheet" href="{% static 'website/css/site.css' %}">
+  <script src="{% static 'website/js/site.js' %}" defer></script>
+</head>
+<body>
+  {% wagtailuserbar %}
+  <a class="skip-link" href="#content">Skip to content</a>
+  <header class="masthead" id="masthead">
+    {% block site_title %}<p class="site-title"><a href="/">KitBash KVM</a></p>{% endblock %}
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="menu" aria-label="Menu" hidden><span></span></button>
+    <nav id="menu" aria-label="Main">
+      {% main_menu as menu %}
+      {% for item in menu %}<a href="{{ item.url }}"{% if item.active %} aria-current="page"{% endif %}>{{ item.title }}</a>{% endfor %}
+    </nav>
+  </header>
+  {% block title_bar %}{% endblock %}
+  <main id="content">{% block content %}{% endblock %}</main>
+  <a class="scroll-up" href="#masthead" aria-label="Back to top" hidden></a>
+</body>
+</html>
