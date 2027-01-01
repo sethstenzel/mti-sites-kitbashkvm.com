@@ -3,7 +3,6 @@
     "kitbash-kvm-logo-wide.png": "KitBash KVM",
     "diagram-to-use-homepage.png": "Diagram: a host laptop connects to KitBash KVM by USB-C; the KVM connects to the target by USB-C for mouse and keyboard, and by HDMI for video",
     "tindie-kvm.png": "KitBash KVM",
-    "tindie-kvm-diy.png": "KitBash KVM DIY kit",
     "kitbash-black-1.png": "An assembled KitBash KVM",
     "web-controller-capture.png": "The web controller in Chrome, showing a Raspberry Pi desktop"
   },
@@ -15,10 +14,9 @@
       ["image", {"image": {"$image": "kitbash-kvm-logo-wide.png"}, "caption": ""}],
       ["text", "<p>KitBash KVM is a DIY hardware and software solution for controlling one machine with another.</p><p>If you have ever wanted to have a simple device to take control of another machine you are working on, be that a server, raspberry pi, or android device, KitBash KVM lets you do that, and is 100% open source.</p>"],
       ["image", {"image": {"$image": "diagram-to-use-homepage.png"}, "caption": ""}],
-      ["text", "<p>You can purchase a preconstructed device, buy a kit, or print and build your own from scratch.</p><p>Then use a free and open source web client to control the target machine.</p><h2>What do I need?</h2>"],
+      ["text", "<p>You can purchase a preconstructed device, or print and build your own from scratch.</p><p>Then use a free and open source web client to control the target machine.</p><h2>What do I need?</h2>"],
       ["products", {"products": [
-        {"name": "KitBash KVM", "price": "$49.98", "url": "https://www.tindie.com/products/iolovers/kitbash-kvm/", "image": {"$image": "tindie-kvm.png"}},
-        {"name": "KitBash KVM DIY KIT", "price": "$29.98", "url": "https://www.tindie.com/products/iolovers/kitbash-kvm-diy-kit/", "image": {"$image": "tindie-kvm-diy.png"}}
+        {"name": "KitBash KVM", "price": "$49.98", "url": "https://www.tindie.com/products/iolovers/kitbash-kvm/", "image": {"$image": "tindie-kvm.png"}}
       ]}],
       ["text", "<h2>I’ve got one, now what?</h2><p>Visit the <b><a href=\"/getting-started/\">Getting Started Guide</a></b>, or if you are feeling adventurous and using Chrome, simply visit <b><a href=\"https://controller.kitbashkvm.com\">controller.kitbashkvm.com</a></b> for a ready to use web client using Google Chrome.</p>"]
     ]
