@@ -43,8 +43,8 @@ figcaption { color: #555; font-size: 13px; margin: 8px 0 16px; }
 main { width: 786px; max-width: 98%; margin: 12px auto 40px; }
 .title-bar + main { margin-top: 42px; }
 
-.products { display: grid; grid-template-columns: 1fr 1fr; gap: 32px; margin-bottom: 28px; align-items: start; }
-.products a { text-align: center; font-size: 36px; }
+.products { display: flex; flex-wrap: wrap; justify-content: center; gap: 32px; margin-bottom: 28px; }
+.products a { flex: 0 1 377px; text-align: center; font-size: 36px; }
 .products img { display: block; margin: 0 auto 12px; }
 
 .buttons { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; }
@@ -67,5 +67,4 @@ main { width: 786px; max-width: 98%; margin: 12px auto 40px; }
 }
 @media (max-width: 600px) {
   main { max-width: 94%; }
-  .products { grid-template-columns: 1fr; }
 }
